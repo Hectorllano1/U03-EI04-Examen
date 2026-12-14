@@ -28,6 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
+		<start-class>org.alixar.daw2.plataforma_de_cine.PlataformaDeCineApplication</start-class>
 	</properties>
 	<dependencies>
 		<!-- Source: https://mvnrepository.com/artifact/org.hibernate.orm/hibernate-core -->
